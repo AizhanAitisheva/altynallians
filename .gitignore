@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+data/alliance_altyn.db
+data/outbox/*.eml
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/outbox/.gitkeep
+data/feedback_training.csv
